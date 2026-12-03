@@ -207,3 +207,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
     ["sci", "자연과학관", "Natural Science Hall", "자연과학관", null, 3.5],
     ["road", "중앙로", "Jungang-ro", null, [-219, -6], 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["안성 장터국밥", "Anseong market rice soup", "🍲", 1.13, 190], ["안성맞춤 한우 덮밥", "Hanwoo beef rice bowl", "🍖", 1.15, 150]];
