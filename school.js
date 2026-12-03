@@ -136,6 +136,26 @@ window.SCHOOL = {
    "rx": ".",
    "goal": 22,
    "xp": 300
+  },
+  {
+   "id": "dairy",
+   "t": [
+    "낙농, 축산 기술 센터 두 곳 둘러보기",
+    "Tour the dairy and livestock tech centers"
+   ],
+   "rx": "낙농|축산",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "named",
+   "t": [
+    "나래관, 비봉관, 호연관 찾아가기",
+    "Find Narae, Bibong and Hoyeon halls"
+   ],
+   "rx": "나래관|비봉관|호연관",
+   "goal": 3,
+   "xp": 60
   }
  ],
  "testBuilding": "본관"
