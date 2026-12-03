@@ -6,6 +6,7 @@
 | --- | --- |
 | 1939년 안성공립농업학교, 이름이 바뀐 해, 1999년 한경대학교, 교훈, 학교 나무와 꽃과 상징 동물, 한아름제 | 한국민족문화대백과사전 「한경대학교」 https://encykorea.aks.ac.kr/Article/E0060972 |
 | 석정동 위치, 서울에서 약 80km, 2023년 한국복지대학교와 통합 | 영어 위키백과 「Hankyong National University」, 한국민족문화대백과사전 |
+| 2026년 가을 축제 백호대동제(9월 30일부터 이틀, 대운동장) | 학교 공지 https://www.hknu.ac.kr/bbs/hkne/203/98717/artclView.do (2026-09-14) |
 | 건물, 길, 버스 정류장 이름 | OpenStreetMap (2026-12-03 받음, 캠퍼스 경계 way 468783700) |
 | 고도 | Mapzen Terrain Tiles on AWS |
 | 1939-03 기부금으로 설립, 04-15 개교, 1996 산업대학원, 2012 일반대학, 동아리 30여 개 | 한국민족문화대백과사전 「한경대학교」 https://encykorea.aks.ac.kr/Article/E0060972 |

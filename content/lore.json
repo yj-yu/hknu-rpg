@@ -1,7 +1,7 @@
 {
  "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
  "talk": [
-  {"t": "가을 축제 한아름제 때는 캠퍼스가 꽉 차요. 이름처럼 한아름 들고 가요.", "en": "Campus fills up for the autumn Hanareum festival. You leave with your arms full, just like the name says."},
+  {"t": "가을 축제 백호대동제 때는 대운동장이 꽉 차요. 무대 앞자리는 일찍 가야 해요.", "en": "The main field fills up for the Baekho autumn festival. Get there early for a spot near the stage."},
   {"t": "상징 동물이 백호래요. 저는 아직 아기 호랑이 단계예요.", "en": "The mascot animal is the white tiger. I'm still at the cub stage."},
   {"t": "가을이면 은행나무가 노랗게 물들어요. 학교 나무다운 존재감이에요.", "en": "In autumn the ginkgo trees turn yellow. Real presence, as befits the school tree."},
   {"t": "봄에 백목련이 피면 학교 꽃 핀 거예요. 사진 찍는 사람이 엄청 많아요.", "en": "When the white magnolias bloom, that's the school flower. Lots of people taking photos."},
@@ -31,7 +31,7 @@
   {"id": "farm", "months": [5], "icon": "🌾", "t": "봄 실습 철", "en": "Spring practicum season", "hint": "제1농학관 들러 봄 실습 소식 듣기", "hintEn": "Stop by Agriculture Hall 1 to hear about spring practicals", "rx": "제1농학관", "xp": 50, "say": "5월엔 실습 나가는 날이 많아요. 운동화가 금방 흙투성이가 돼요.", "sayEn": "May has lots of field practicals. Your sneakers get muddy fast."},
   {"id": "final", "months": [6, 12], "icon": "📚", "t": "기말고사 기간", "en": "Final exams", "hint": "빈 강의실 하나 차지하기", "hintEn": "Claim an empty classroom", "kind": "lecture", "xp": 70, "say": "기말엔 빈 강의실 찾는 게 첫 번째 시험이에요.", "sayEn": "In finals, finding an empty classroom is the first exam."},
   {"id": "summer", "months": [7, 8], "icon": "☀️", "t": "여름 방학", "en": "Summer break", "hint": "방학 중 실험실 들르기", "hintEn": "Drop by a lab over the break", "kind": "lab", "xp": 50, "say": "여름 방학엔 실험실이 캠퍼스에서 제일 시원한 곳이에요.", "sayEn": "Over summer break, the lab is the coolest place on campus."},
-  {"id": "fest", "months": [10], "icon": "🎉", "t": "가을 축제 한아름제", "en": "Hanareum autumn festival", "hint": "지역복합문화관 쪽 행사 둘러보기", "hintEn": "Look around the events near the Community Culture Complex", "rx": "지역복합문화관", "xp": 70, "say": "한아름제 때는 캠퍼스가 꽉 차요. 돌아갈 땐 이름처럼 한아름 들고 가요.", "sayEn": "Campus is packed during Hanareum. Like the name says, you leave with your arms full."},
+  {"id": "fest", "months": [9, 10], "icon": "🎉", "t": "가을 축제 백호대동제", "en": "Baekho autumn festival", "hint": "지역복합문화관 쪽 행사 둘러보기", "hintEn": "Look around the events near the Community Culture Complex", "rx": "지역복합문화관", "xp": 70, "say": "백호대동제 이틀 동안은 캠퍼스가 꽉 차요. 돌아갈 땐 양손이 가득해요.", "sayEn": "For the two days of the Baekho festival, campus is packed. You head home with your hands full."},
   {"id": "ginkgo", "months": [11], "icon": "🍂", "t": "은행잎 물드는 늦가을", "en": "Ginkgo leaves in late autumn", "hint": "인문사회관 가는 길에 은행잎 밟기", "hintEn": "Walk through the ginkgo leaves on the way to the Humanities and Social Sciences Hall", "rx": "인문사회관", "xp": 50, "say": "학교 나무가 은행나무라 11월엔 길이 온통 노래요. 냄새는 조금 참아야 하고요.", "sayEn": "The school tree is the ginkgo, so November paints the paths yellow. You just have to put up with the smell."},
   {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "체육관에서 몸 풀기", "hintEn": "Loosen up at the gym", "rx": "체육관", "xp": 40, "say": "방학엔 체육관이 넓어 보여요. 사실 사람이 없어서 그래요.", "sayEn": "Over break the gym looks huge. Really it's just empty."}
  ]

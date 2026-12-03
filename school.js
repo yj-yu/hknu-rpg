@@ -57,8 +57,8 @@ window.SCHOOL = {
   ],
   [
    25,
-   "한아름제 주역",
-   "Hanareum Festival Star"
+   "백호대동제 주역",
+   "Baekho Festival Star"
   ],
   [
    30,
