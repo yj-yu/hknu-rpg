@@ -1,0 +1,41 @@
+{
+ "name": "한경국립대 RPG",
+ "short_name": "한경국립대 RPG",
+ "description": "한경국립대학교 안성캠퍼스를 걸어 다니는 3D 캠퍼스 RPG (비공식 팬 프로젝트)",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#00704a",
+ "theme_color": "#00704a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "categories": [
+  "games",
+  "education"
+ ]
+}
