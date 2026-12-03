@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   campus.json 은 한경국립대 안성캠퍼스(OSM, 2026-12-03). start 는 정문 안쪽 길, 북쪽(캠퍼스 안)을 본다. */
 window.SCHOOL = {
  "id": "hknu",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Anseong campus"
  ],
  "start": [
-  320,
-  581
+  99,
+  200
  ],
- "yaw": -2.567,
+ "yaw": 3.1416,
  "titles": [
   [
    1,
@@ -27,8 +27,8 @@ window.SCHOOL = {
   ],
   [
    3,
-   "캠퍼스 산책러",
-   "Campus Stroller"
+   "석정동 산책러",
+   "Seokjeong-dong Stroller"
   ],
   [
    5,
@@ -37,8 +37,8 @@ window.SCHOOL = {
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "은행나무 그늘 단골",
+   "Ginkgo Shade Regular"
   ],
   [
    12,
@@ -47,8 +47,8 @@ window.SCHOOL = {
   ],
   [
    16,
-   "연구실 야행성",
-   "Lab Night Owl"
+   "실습장 야행성",
+   "Practice Field Night Owl"
   ],
   [
    20,
@@ -57,8 +57,8 @@ window.SCHOOL = {
   ],
   [
    25,
-   "캠퍼스 안내자",
-   "Campus Guide"
+   "한아름제 주역",
+   "Hanareum Festival Star"
   ],
   [
    30,
@@ -70,52 +70,72 @@ window.SCHOOL = {
   {
    "id": "lib",
    "t": [
-    "도서관 찾아가기",
-    "Visit the library"
+    "중앙도서관 찾아가기",
+    "Visit the Central Library"
    ],
    "kind": "library",
    "goal": 1,
    "xp": 50
   },
   {
-   "id": "lab",
+   "id": "agri",
    "t": [
-    "연구동 세 곳 둘러보기",
-    "Visit three research buildings"
+    "농학 건물 세 곳(제1농학관, 제2농학관, 농업과학교육원 등)",
+    "Three agriculture buildings (Agriculture Halls 1 and 2, Ag Science Education Center)"
    ],
-   "kind": "lab",
+   "rx": "농학관|농업과학|낙농|축산",
+   "goal": 3,
+   "xp": 120
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공대 라인 세 곳(3공학관, 기계공학관, 공동실험실습관)",
+    "Engineering row: three buildings"
+   ],
+   "rx": "공학관|공동실험",
    "goal": 3,
    "xp": 100
   },
   {
    "id": "food",
    "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
+    "후생관에서 밥 먹기",
+    "Grab a meal at the Student Welfare Hall"
    ],
    "kind": "food",
-   "goal": 2,
-   "xp": 60
+   "goal": 1,
+   "xp": 40
   },
   {
    "id": "club",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "학생회관, 체육관, 지역복합문화관 들르기",
+    "Drop by the Student Center, Gym and Community Culture Center"
    ],
    "kind": "club",
-   "goal": 1,
-   "xp": 50
-  },
-  {
-   "id": "dorm",
-   "t": [
-    "생활관 세 곳 둘러보기",
-    "Tour three dorms"
-   ],
-   "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "lab",
+   "t": [
+    "연구 센터 세 곳 둘러보기",
+    "Visit three research centers"
+   ],
+   "kind": "lab",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "all",
+   "t": [
+    "안성캠퍼스 건물 22곳 발견",
+    "Discover 22 Anseong campus buildings"
+   ],
+   "rx": ".",
+   "goal": 22,
+   "xp": 300
   }
  ],
  "testBuilding": "본관"

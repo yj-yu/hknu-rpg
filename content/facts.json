@@ -2,12 +2,36 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "한경국립대학교는 경기 안성시 석정동에 본캠퍼스가 있다.",
-   "en": "Its main campus is in Seokjeong-dong, Anseong, Gyeonggi."
+   "t": "한경국립대학교 본캠퍼스는 경기 안성시 석정동에 있다. 서울에서 80km쯤 떨어져 있다.",
+   "en": "The main campus is in Seokjeong-dong, Anseong, Gyeonggi, about 80 km from Seoul."
   },
   {
-   "t": "한경대와 한국복지대가 합쳐 한경국립대가 됐다.",
-   "en": "It became Hankyong National University when Hankyong and Korea National University of Welfare merged."
+   "t": "뿌리는 1939년 문을 연 안성공립농업학교다.",
+   "en": "Its roots go back to Anseong Public Agricultural School, which opened in 1939."
+  },
+  {
+   "t": "안성농업고등학교, 안성농업전문대학, 안성산업대학교를 거쳐 1999년 한경대학교가 됐다.",
+   "en": "It went from agricultural high school to agricultural college to Anseong Industrial University, and became Hankyong National University in 1999."
+  },
+  {
+   "t": "2023년 한국복지대학교와 하나가 되어 한경국립대학교로 새로 출발했다.",
+   "en": "In 2023 it merged with Korea National University of Welfare and relaunched as Hankyong National University."
+  },
+  {
+   "t": "학교 나무는 은행나무, 꽃은 백목련, 상징 동물은 백호다.",
+   "en": "The school tree is the ginkgo, the flower is the white magnolia, and the mascot animal is the white tiger."
+  },
+  {
+   "t": "가을 축제 이름은 한아름제다.",
+   "en": "The autumn festival is called Hanareum."
+  },
+  {
+   "t": "교훈은 진리, 창조, 실천이다.",
+   "en": "The motto is truth, creation, practice."
+  },
+  {
+   "t": "농업 생명과학 전통에 공학, 인문사회, 자연과학이 더해진 종합대학이다.",
+   "en": "A full university that adds engineering, humanities, social and natural sciences to its agriculture and life science tradition."
   }
  ],
  "kind": {
