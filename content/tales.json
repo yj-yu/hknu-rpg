@@ -129,16 +129,16 @@
   }
  ],
  "finds": [
-  {"id": "ginkgo", "icon": "🍂", "n": "노란 은행잎", "d": "한경이 얼굴을 꼭 닮은 은행잎. 1억 년 버틴 나무의 잎이다.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Yellow ginkgo leaf", "d": "A leaf shaped just like Hankyongyi's face, from a tree species 100 million years old."}},
-  {"id": "tulipbloom", "icon": "🌷", "n": "튤립 한 송이", "d": "300가지 넘는 색 가운데 하나. 무슨 색을 주웠는지는 주운 사람 마음이다.", "at": {"near": "^본관$"}, "en": {"n": "A single tulip", "d": "One of over 300 colors. Which color you picked up is up to you."}},
-  {"id": "paw", "icon": "🐾", "n": "백호 발자국", "d": "축제가 끝난 운동장에 찍힌 커다란 하얀 발자국.", "at": {"spot": "field"}, "en": {"n": "White tiger pawprint", "d": "A big white pawprint left on the field after the festival."}},
-  {"id": "wristband", "icon": "🎀", "n": "花:ONE 입장 팔찌", "d": "2026 백호대동제 입장 팔찌. 이게 있어야 행운의 다트를 던졌다.", "at": {"near": "^학생회관$"}, "en": {"n": "Flower One wristband", "d": "The 2026 Baekho festival wristband. You needed it to throw the lucky dart."}},
-  {"id": "postcard1939", "icon": "📮", "n": "4월 15일 개교 엽서", "d": "1939년 기부금으로 세운 농업학교가 문을 연 날을 기념한 엽서.", "at": {"spot": "gate"}, "en": {"n": "April 15 founding postcard", "d": "A postcard marking the day the donation-built farm school opened in 1939."}},
-  {"id": "milk", "icon": "🥛", "n": "낙농센터 우유병", "d": "그린낙농기술지원센터 이름이 찍힌 작은 유리병.", "at": {"near": "^그린낙농기술지원센터$"}, "en": {"n": "Dairy center milk bottle", "d": "A little glass bottle stamped with the Green Dairy Center's name."}},
-  {"id": "mongolia", "icon": "✉️", "n": "몽골에서 온 감사 편지", "d": "같은 이름의 축산기술지원센터가 생긴 몽골에서 날아온 편지.", "at": {"near": "^제2농학관, 축산기술지원센터$"}, "en": {"n": "Thank-you letter from Mongolia", "d": "A letter from Mongolia, where a center with the same name opened."}},
-  {"id": "boots", "icon": "🥾", "n": "흙 묻은 장화", "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.", "at": {"spot": "farm"}, "en": {"n": "Muddy boots", "d": "Boots lined up by the practice field. School footwear since 1939."}},
-  {"id": "brass", "icon": "🥄", "n": "안성맞춤 유기 숟가락", "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.", "at": {"near": "^후생관$"}, "en": {"n": "Anseong brass spoon", "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly."}},
-  {"id": "fan", "icon": "🪭", "n": "남사당 줄타기 부채", "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.", "at": {"spot": "eastgate"}, "en": {"n": "Namsadang tightrope fan", "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate."}}
+  {"id": "ginkgo", "icon": "🍂", "n": "노란 은행잎", "d": "한경이 얼굴을 꼭 닮은 은행잎. 1억 년 버틴 나무의 잎이다.", "h": "시험 기간 두 번째 집이 되는 책의 건물", "at": {"near": "^중앙도서관$"}, "en": {"n": "Yellow ginkgo leaf", "d": "A leaf shaped just like Hankyongyi's face, from a tree species 100 million years old.", "h": "The book building that becomes a second home at exam time"}},
+  {"id": "tulipbloom", "icon": "🌷", "n": "튤립 한 송이", "d": "300가지 넘는 색 가운데 하나. 무슨 색을 주웠는지는 주운 사람 마음이다.", "h": "대학 본부가 들어 있는 건물 앞", "at": {"near": "^본관$"}, "en": {"n": "A single tulip", "d": "One of over 300 colors. Which color you picked up is up to you.", "h": "Outside the building that houses the administration"}},
+  {"id": "paw", "icon": "🐾", "n": "백호 발자국", "d": "축제가 끝난 운동장에 찍힌 커다란 하얀 발자국.", "h": "축제가 끝난 넓은 운동장", "at": {"spot": "field"}, "en": {"n": "White tiger pawprint", "d": "A big white pawprint left on the field after the festival.", "h": "On the wide field after the festival"}},
+  {"id": "wristband", "icon": "🎀", "n": "花:ONE 입장 팔찌", "d": "2026 백호대동제 입장 팔찌. 이게 있어야 행운의 다트를 던졌다.", "h": "총학생회실이 있는 건물 근처", "at": {"near": "^학생회관$"}, "en": {"n": "Flower One wristband", "d": "The 2026 Baekho festival wristband. You needed it to throw the lucky dart.", "h": "Near the building with the student council office"}},
+  {"id": "postcard1939", "icon": "📮", "n": "4월 15일 개교 엽서", "d": "1939년 기부금으로 세운 농업학교가 문을 연 날을 기념한 엽서.", "h": "학교로 들어서는 첫 문 근처", "at": {"spot": "gate"}, "en": {"n": "April 15 founding postcard", "d": "A postcard marking the day the donation-built farm school opened in 1939.", "h": "Near the first gate into campus"}},
+  {"id": "milk", "icon": "🥛", "n": "낙농센터 우유병", "d": "그린낙농기술지원센터 이름이 찍힌 작은 유리병.", "h": "젖소 연구를 돕는 센터 앞", "at": {"near": "^그린낙농기술지원센터$"}, "en": {"n": "Dairy center milk bottle", "d": "A little glass bottle stamped with the Green Dairy Center's name.", "h": "Outside the center that supports dairy research"}},
+  {"id": "mongolia", "icon": "✉️", "n": "몽골에서 온 감사 편지", "d": "같은 이름의 축산기술지원센터가 생긴 몽골에서 날아온 편지.", "h": "먼 초원 나라와 이어진 축산 건물", "at": {"near": "^제2농학관, 축산기술지원센터$"}, "en": {"n": "Thank-you letter from Mongolia", "d": "A letter from Mongolia, where a center with the same name opened.", "h": "The livestock building linked to a faraway grassland"}},
+  {"id": "boots", "icon": "🥾", "n": "흙 묻은 장화", "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.", "h": "장화 자국이 남은 흙냄새 나는 실습 밭", "at": {"spot": "farm"}, "en": {"n": "Muddy boots", "d": "Boots lined up by the practice field. School footwear since 1939.", "h": "The practice field that smells of soil"}},
+  {"id": "brass", "icon": "🥄", "n": "안성맞춤 유기 숟가락", "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.", "h": "새내기가 첫 학식을 먹는 건물", "at": {"near": "^후생관$"}, "en": {"n": "Anseong brass spoon", "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly.", "h": "Where freshmen eat their first cafeteria meal"}},
+  {"id": "fan", "icon": "🪭", "n": "남사당 줄타기 부채", "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.", "h": "시내로 곧장 이어지는 동쪽 문", "at": {"spot": "eastgate"}, "en": {"n": "Namsadang tightrope fan", "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate.", "h": "The east gate that opens straight into town"}}
  ],
  "folks": [
   {
@@ -156,6 +156,10 @@
     "나는 호기심 많은 스무 살 대학생이라 행사마다 얼굴을 내밀어.",
     "백호대동제 때 花:ONE 팔찌 찬 사람만 행운의 다트를 던졌거든. 그 팔찌 하나가 이 근처에 떨어졌어!"
    ],
+   "after": [
+    "운동장까지 왔구나! 가을 축제 때 여기가 꽉 차. 나는 무대 옆에서 춤춰.",
+    "은행잎 노래지는 11월에 또 놀러 와. 내 얼굴 닮은 잎이 길에 쫙 깔려."
+   ],
    "en": {
     "n": "Hangyeong mascot",
     "role": "Hangyeong, the school character, announcing events outside the Student Center",
@@ -163,6 +167,10 @@
      "Rawr! I'm Hangyeong. A white tiger with a ginkgo leaf face.",
      "I'm a curious twenty-year-old student, so I show up at every event.",
      "At Baekho Daedongje only people wearing the 花:ONE wristband could throw the lucky darts. One of those fell around here!"
+    ],
+    "after": [
+     "You made it to the field! It gets packed here during the fall festival. I dance by the stage.",
+     "Come back in November when the ginkgo turns. Leaves shaped like my face cover every path."
     ]
    }
   },
@@ -182,6 +190,10 @@
     "교명 공모 1등 이름은 다른 대학이랑 헷갈려서 못 썼대. 이름 짓기가 시험보다 어렵다니까.",
     "튤립 한 송이 떨어졌던데, 무슨 색인지는 줍는 사람 마음이야."
    ],
+   "after": [
+    "동문까지 왔네. 문 밖이 바로 안성 시내야. 오늘은 시내 구경으로 마무리해.",
+    "4월에 오면 튤립이 한창이야. 개교기념일이랑 같이 피거든."
+   ],
    "en": {
     "n": "Tulip senior",
     "role": "A senior who counts the tulip colors outside the Main Building each spring",
@@ -190,6 +202,10 @@
      "In 2023 we merged with Korea National University of Welfare and became Hankyong National University. Feels like the right flower.",
      "The name that won the naming contest couldn't be used because it was too close to another school's. Naming is harder than exams.",
      "A tulip fell around here. What color it is depends on who picks it up."
+    ],
+    "after": [
+     "You reached the east gate. Downtown Anseong is right outside. Finish the day with a stroll in town.",
+     "Come in April when the tulips are at their best. They bloom right around founding day."
     ]
    }
   },
@@ -209,6 +225,10 @@
     "저는 강의실보다 여기서 더 많이 배우는 것 같아요. 손으로 기르면 안 잊어버리거든요.",
     "장화 한 켤레 가지런히 놓여 있는 거 보이죠? 1939년부터 내려온 학교 신발이에요."
    ],
+   "after": [
+    "실습장까지 오셨네요. 흙 만진 손은 한동안 냄새가 남아요. 그게 이 학교 기념품이에요.",
+    "5월에 오면 실습 나가는 날이 많아서 장화가 다 비어 있을 거예요."
+   ],
    "en": {
     "n": "Farm field boots student",
     "role": "An agriculture student who grabs boots before class",
@@ -217,6 +237,10 @@
      "The name changed a few times, but founding day has stayed the same.",
      "I think I learn more here than in the classroom. What you grow by hand, you don't forget.",
      "See the boots lined up neatly? School footwear since 1939."
+    ],
+    "after": [
+     "You made it to the practice farm. Hands that touch this soil keep the smell for a while. That's this school's souvenir.",
+     "Come in May and most of the boots will be out in the fields."
     ]
    }
   },
@@ -260,6 +284,9 @@
     "옛날엔 서원이랑 학교에 즐겨 심었다니까 도서관 앞이 딱 제자리지.",
     "노란 잎 하나 주워 봐. 한경이 얼굴이랑 똑같이 생겼어."
    ],
+   "after": [
+    "한 바퀴 돌고 왔어? 그럼 이제 동아리 하나만 골라. 서른 개 넘는 중에 하나, 어렵지 않지?"
+   ],
    "en": {
     "n": "Club recruiter senior",
     "role": "A junior handing out club flyers under the ginkgo trees",
@@ -268,6 +295,9 @@
      "Our school tree is the ginkgo, a living fossil that's lasted a hundred million years.",
      "It used to be planted at seowon and schools, so in front of the library is right where it belongs.",
      "Pick up a yellow leaf. It looks just like Hangyeong's face."
+    ],
+    "after": [
+     "Back from your lap? Now pick one club. Just one out of thirty-plus, how hard can it be?"
     ]
    }
   }

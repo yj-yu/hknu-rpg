@@ -34,5 +34,22 @@
   {"id": "fest", "months": [9, 10], "icon": "🎉", "t": "가을 축제 백호대동제", "en": "Baekho autumn festival", "hint": "지역복합문화관 쪽 행사 둘러보기", "hintEn": "Look around the events near the Community Culture Complex", "rx": "지역복합문화관", "xp": 70, "say": "백호대동제 이틀 동안은 캠퍼스가 꽉 차요. 돌아갈 땐 양손이 가득해요.", "sayEn": "For the two days of the Baekho festival, campus is packed. You head home with your hands full."},
   {"id": "ginkgo", "months": [11], "icon": "🍂", "t": "은행잎 물드는 늦가을", "en": "Ginkgo leaves in late autumn", "hint": "인문사회관 가는 길에 은행잎 밟기", "hintEn": "Walk through the ginkgo leaves on the way to the Humanities and Social Sciences Hall", "rx": "인문사회관", "xp": 50, "say": "학교 나무가 은행나무라 11월엔 길이 온통 노래요. 냄새는 조금 참아야 하고요.", "sayEn": "The school tree is the ginkgo, so November paints the paths yellow. You just have to put up with the smell."},
   {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "체육관에서 몸 풀기", "hintEn": "Loosen up at the gym", "rx": "체육관", "xp": 40, "say": "방학엔 체육관이 넓어 보여요. 사실 사람이 없어서 그래요.", "sayEn": "Over break the gym looks huge. Really it's just empty."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "후생관 학식이 오늘따라 든든하다.", "en": "The Husaeng Hall cafeteria meal is extra filling today."},
+   {"t": "은행잎을 밟아도 오늘은 냄새가 안 난다.", "en": "Step on ginkgo today and somehow no smell."},
+   {"t": "오늘은 하는 일마다 안성맞춤이다.", "en": "Everything you do today fits just right, like Anseong brassware."},
+   {"t": "행사장에서 한경이가 손을 흔들어 줄 운.", "en": "Hangyeong the white tiger may wave at you at an event."},
+   {"t": "집에 가는 고속버스 좌석이 창가로 잡힌다.", "en": "You get a window seat on the express bus home."},
+   {"t": "튤립 꽃밭처럼 오늘 만나는 사람들과 색이 잘 어울린다.", "en": "Like a bed of tulips, you blend well with everyone you meet today."}
+  ],
+  "items": [
+   {"i": "🐯", "n": "백호 키링", "en": {"n": "White tiger keyring"}},
+   {"i": "🖍️", "n": "튤립 색연필 세트", "en": {"n": "Tulip-colored pencil set"}},
+   {"i": "🍂", "n": "은행잎 책갈피", "en": {"n": "Ginkgo leaf bookmark"}},
+   {"i": "🎟️", "n": "남사당 공연 관람권", "en": {"n": "Namsadang performance ticket"}},
+   {"i": "🚌", "n": "고속버스 왕복표", "en": {"n": "Round-trip express bus ticket"}}
+  ]
+ }
 }
