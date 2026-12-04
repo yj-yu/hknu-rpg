@@ -271,5 +271,34 @@
     ]
    }
   }
- ]
+ ],
+ "clubs": [
+ null,
+ {
+  "n": "농구 동아리 농동",
+  "d": "체육분과 중앙동아리. 해 질 녘 코트에서 3대3 한 판, 진 팀이 공을 줍는다.",
+  "en": {
+   "n": "Nongdong basketball club",
+   "d": "A central sports club. A 3-on-3 game on the court at dusk, and the losing team fetches the balls."
+  }
+ },
+ null,
+ {
+  "n": "보드게임 동아리 다이서",
+  "d": "주사위 구르는 소리가 천막 밖까지 들린다. 처음 온 사람에게는 한 판 두면서 규칙을 알려 준다.",
+  "en": {
+   "n": "Dicer board game club",
+   "d": "You can hear dice rolling from outside the tent. Newcomers learn the rules by playing a round."
+  }
+ },
+ {
+  "n": "게임개발 동아리 파밍",
+  "d": "직접 만든 게임을 노트북에 띄워 두었다. 버그를 찾아 주면 고맙다며 받아 적는다.",
+  "en": {
+   "n": "FARMING-GAMES game dev club",
+   "d": "Their own games are running on a laptop. Find a bug and they thank you and write it down."
+  }
+ },
+ null
+]
 }
