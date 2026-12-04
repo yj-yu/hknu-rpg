@@ -1,0 +1,143 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "baekho",
+   "icon": "🐯",
+   "n": "은행잎 얼굴의 백호",
+   "intro": "학교 캐릭터 한경이는 얼굴이 은행잎 모양인 흰 호랑이다. 학교 나무와 상징 동물을 한 몸에 담았다. 한경이가 좋아할 만한 곳을 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"near": "^중앙도서관$"},
+     "n": "중앙도서관",
+     "t": "학교 나무 은행나무는 1억 년을 버틴 살아 있는 화석이다. 옛날엔 서원과 학교에 즐겨 심었다. 그러니 도서관 앞이 제자리다.",
+     "en": {"n": "Central Library", "t": "The school tree, the ginkgo, is a living fossil that has hung on for about 100 million years. People used to plant it at old academies and schools, so the library is right where it belongs."}
+    },
+    {
+     "at": {"near": "^학생회관$"},
+     "n": "학생회관",
+     "t": "한경이는 호기심 많은 스무 살 대학생이라 행사마다 얼굴을 내민다는 설정이다. 총학생회실도 이 건물에 있으니, 행사 소식이 제일 먼저 도는 곳이다.",
+     "en": {"n": "Student Center", "t": "Hankyongyi is meant to be a curious 20-year-old student who turns up at every event. The student council office is in this building too, so event news starts here."}
+    },
+    {
+     "at": {"near": "^본관$"},
+     "n": "본관",
+     "t": "백호는 백두산부터 시베리아까지 사는 동물로, 학교는 여기에 자유와 용기, 끈기와 개척 정신을 담았다고 소개한다. 서류 마감 앞에서는 끈기가 제일 필요하다.",
+     "en": {"n": "Main Building", "t": "The white tiger roams from Baekdu Mountain to Siberia, and the school says it stands for freedom, courage, perseverance and a pioneering spirit. Facing a paperwork deadline, perseverance matters most."}
+    },
+    {
+     "at": {"spot": "field"},
+     "n": "대운동장",
+     "t": "가을이면 백호대동제 무대가 선다. 2026년 주제는 '화원(花:ONE)'이었고, 입장 팔찌를 찬 사람만 행운의 다트를 던질 수 있었다.",
+     "en": {"n": "Main Field", "t": "Every autumn the Baekho Daedongje stage goes up here. The 2026 theme was Hwawon, Flower One, and only those wearing the festival wristband got to throw the lucky dart."}
+    }
+   ],
+   "quiz": {
+    "q": "학교 캐릭터 한경이의 얼굴은 무엇을 닮았을까요?",
+    "o": ["은행잎", "튤립 꽃잎", "단풍잎"],
+    "a": 0,
+    "en": {"q": "What is the face of the school character Hankyongyi shaped like?", "o": ["A ginkgo leaf", "A tulip petal", "A maple leaf"]}
+   },
+   "en": {"n": "The Ginkgo-Faced White Tiger", "intro": "The school character Hankyongyi is a white tiger with a ginkgo leaf face, the school tree and mascot animal in one. Follow the places Hankyongyi would love."}
+  },
+  {
+   "id": "farm1939",
+   "icon": "🐄",
+   "n": "1939 농업학교의 흙냄새",
+   "intro": "1939년 3월, 기부금을 모아 농업학교를 세웠고 4월 15일 처음 문을 열었다. 그 흙냄새가 지금도 남은 곳을 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "gate"},
+     "n": "정문",
+     "t": "안성공립농업학교에서 시작해 농업고등학교, 농업전문대학, 산업대학교를 거쳐 1999년 한경대학교가 됐다. 이름은 몇 번 바뀌어도 개교기념일은 4월 15일 그대로다.",
+     "en": {"n": "Main Gate", "t": "From agricultural school to agricultural high school, junior college and industrial university, it became Hankyong National University in 1999. The name changed several times, but founding day stayed April 15."}
+    },
+    {
+     "at": {"near": "^제1농학관$"},
+     "n": "제1농학관",
+     "t": "농학관이 1, 2로 나뉠 만큼 농업은 이 학교의 큰 줄기다. 이 앞을 지나면 흙 냄새가 난다는 학생도 있다.",
+     "en": {"n": "First Agriculture Hall", "t": "Agriculture is big enough here to need two halls. Some students swear you can smell soil walking past."}
+    },
+    {
+     "at": {"near": "^그린낙농기술지원센터$"},
+     "n": "그린낙농기술지원센터",
+     "t": "낙농을 연구하는 센터. 학교는 일본 홋카이도의 낙농 대학과도 자매결연을 맺었다. 소 이야기로 바다를 건넌 셈이다.",
+     "en": {"n": "Green Dairy Technology Support Center", "t": "A center for dairy research. The school also has a sister tie with a dairy college in Hokkaido, Japan. Cows got this school across the sea."}
+    },
+    {
+     "at": {"near": "^제2농학관, 축산기술지원센터$"},
+     "n": "축산기술지원센터",
+     "t": "2024년 몽골의 한 생명과학 대학에 같은 이름의 축산기술지원센터가 문을 열었다. 이 학교가 쌓은 축산 연구 경험을 건네준 자리다.",
+     "en": {"n": "Livestock Technology Support Center", "t": "In 2024 a Livestock Technology Support Center with the same name opened at a life sciences university in Mongolia, built on the livestock know-how this school shared."}
+    },
+    {
+     "at": {"spot": "farm"},
+     "n": "농업 실습장",
+     "t": "강의실에서 배운 걸 손으로 기르는 곳. 1939년 농업학교 학생들도 아마 이렇게 장화부터 챙겼을 것이다.",
+     "en": {"n": "Farm Practice Grounds", "t": "Where classroom lessons get grown by hand. The 1939 farm school students probably grabbed their boots first too."}
+    }
+   ],
+   "quiz": {
+    "q": "한경국립대 개교기념일은 언제일까요?",
+    "o": ["4월 15일", "9월 30일", "3월 1일"],
+    "a": 0,
+    "en": {"q": "When is HKNU's Founding Day?", "o": ["April 15", "September 30", "March 1"]}
+   },
+   "en": {"n": "The Soil of the 1939 Farm School", "intro": "In March 1939, donations were pooled to found an agricultural school, which opened on April 15. Walk the places that still smell of that soil."}
+  },
+  {
+   "id": "tulip",
+   "icon": "🌷",
+   "n": "튤립처럼 여러 색으로",
+   "intro": "지금 학교 꽃은 튤립이다. 300가지가 넘는 색이 한데 어울린다는 뜻을 담았다. 2023년 두 학교가 하나가 된 뒤 고른 꽃답다. 시내 한가운데 캠퍼스를 여러 색으로 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"near": "^본관$"},
+     "n": "본관",
+     "t": "2023년 한국복지대학교와 합쳐 한경국립대학교가 됐다. 교명 공모에서 1등 한 이름은 다른 대학과 헷갈릴 수 있어 못 썼다. 이름 짓기가 시험보다 어렵다.",
+     "en": {"n": "Main Building", "t": "In 2023 it merged with Korea National University of Welfare to become HKNU. The top pick in the naming poll couldn't be used because it was too close to another university's name. Naming is harder than any exam."}
+    },
+    {
+     "at": {"spot": "plaza"},
+     "n": "도서관 앞 쉼터",
+     "t": "시험 기간엔 커피 들고 나온 사람들이 여기서 숨을 고른다. 평택캠퍼스는 장애가 있든 없든 함께 배우는 캠퍼스를 내세운다. 쉼터 벤치도 누구에게나 열려 있다.",
+     "en": {"n": "Library Square", "t": "In exam season, people step out here with coffee to catch their breath. The Pyeongtaek campus stands for learning together, with or without disability, and these benches are open to everyone too."}
+    },
+    {
+     "at": {"near": "^지역복합문화관$"},
+     "n": "지역복합문화관",
+     "t": "학교가 동네와 함께 쓰는 문화 공간. 담장 너머가 바로 안성 시내라, 학교와 도시의 경계가 유난히 얇다.",
+     "en": {"n": "Community Culture Complex", "t": "A culture space the school shares with the neighborhood. Downtown Anseong starts right past the wall, so the line between school and town is unusually thin."}
+    },
+    {
+     "at": {"spot": "eastgate"},
+     "n": "동문",
+     "t": "대학로 쪽으로 난 문. 수업 끝나고 이 문을 나서면 몇 걸음 만에 시내 구경이 시작된다.",
+     "en": {"n": "East Gate", "t": "The gate onto Daehak-ro. Step out after class and a few paces later you're exploring downtown."}
+    }
+   ],
+   "quiz": {
+    "q": "지금 한경국립대의 학교 꽃 튤립에는 어떤 뜻이 담겼을까요?",
+    "o": ["여러 색이 한데 어울림", "빠른 봄소식", "변하지 않는 우정"],
+    "a": 0,
+    "en": {"q": "What does HKNU's school flower, the tulip, stand for?", "o": ["Many colors coming together", "Early news of spring", "Unchanging friendship"]}
+   },
+   "en": {"n": "Many Colors Like a Tulip", "intro": "The school flower is now the tulip, chosen for its 300-plus colors coming together, fitting for a school that became one out of two in 2023. Walk the downtown campus in many colors."}
+  }
+ ],
+ "finds": [
+  {"id": "ginkgo", "icon": "🍂", "n": "노란 은행잎", "d": "한경이 얼굴을 꼭 닮은 은행잎. 1억 년 버틴 나무의 잎이다.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Yellow ginkgo leaf", "d": "A leaf shaped just like Hankyongyi's face, from a tree species 100 million years old."}},
+  {"id": "tulipbloom", "icon": "🌷", "n": "튤립 한 송이", "d": "300가지 넘는 색 가운데 하나. 무슨 색을 주웠는지는 주운 사람 마음이다.", "at": {"near": "^본관$"}, "en": {"n": "A single tulip", "d": "One of over 300 colors. Which color you picked up is up to you."}},
+  {"id": "paw", "icon": "🐾", "n": "백호 발자국", "d": "축제가 끝난 운동장에 찍힌 커다란 하얀 발자국.", "at": {"spot": "field"}, "en": {"n": "White tiger pawprint", "d": "A big white pawprint left on the field after the festival."}},
+  {"id": "wristband", "icon": "🎀", "n": "花:ONE 입장 팔찌", "d": "2026 백호대동제 입장 팔찌. 이게 있어야 행운의 다트를 던졌다.", "at": {"near": "^학생회관$"}, "en": {"n": "Flower One wristband", "d": "The 2026 Baekho festival wristband. You needed it to throw the lucky dart."}},
+  {"id": "postcard1939", "icon": "📮", "n": "4월 15일 개교 엽서", "d": "1939년 기부금으로 세운 농업학교가 문을 연 날을 기념한 엽서.", "at": {"spot": "gate"}, "en": {"n": "April 15 founding postcard", "d": "A postcard marking the day the donation-built farm school opened in 1939."}},
+  {"id": "milk", "icon": "🥛", "n": "낙농센터 우유병", "d": "그린낙농기술지원센터 이름이 찍힌 작은 유리병.", "at": {"near": "^그린낙농기술지원센터$"}, "en": {"n": "Dairy center milk bottle", "d": "A little glass bottle stamped with the Green Dairy Center's name."}},
+  {"id": "mongolia", "icon": "✉️", "n": "몽골에서 온 감사 편지", "d": "같은 이름의 축산기술지원센터가 생긴 몽골에서 날아온 편지.", "at": {"near": "^제2농학관, 축산기술지원센터$"}, "en": {"n": "Thank-you letter from Mongolia", "d": "A letter from Mongolia, where a center with the same name opened."}},
+  {"id": "boots", "icon": "🥾", "n": "흙 묻은 장화", "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.", "at": {"spot": "farm"}, "en": {"n": "Muddy boots", "d": "Boots lined up by the practice field. School footwear since 1939."}},
+  {"id": "brass", "icon": "🥄", "n": "안성맞춤 유기 숟가락", "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.", "at": {"near": "^후생관$"}, "en": {"n": "Anseong brass spoon", "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly."}},
+  {"id": "fan", "icon": "🪭", "n": "남사당 줄타기 부채", "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.", "at": {"spot": "eastgate"}, "en": {"n": "Namsadang tightrope fan", "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate."}}
+ ]
+}
