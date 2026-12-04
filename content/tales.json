@@ -139,5 +139,137 @@
   {"id": "boots", "icon": "🥾", "n": "흙 묻은 장화", "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.", "at": {"spot": "farm"}, "en": {"n": "Muddy boots", "d": "Boots lined up by the practice field. School footwear since 1939."}},
   {"id": "brass", "icon": "🥄", "n": "안성맞춤 유기 숟가락", "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.", "at": {"near": "^후생관$"}, "en": {"n": "Anseong brass spoon", "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly."}},
   {"id": "fan", "icon": "🪭", "n": "남사당 줄타기 부채", "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.", "at": {"spot": "eastgate"}, "en": {"n": "Namsadang tightrope fan", "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate."}}
+ ],
+ "folks": [
+  {
+   "id": "hangyeong",
+   "icon": "🐯",
+   "n": "한경이 인형탈",
+   "role": "학생회관 앞에서 행사를 알리는 학교 캐릭터 한경이",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "trail": "baekho",
+   "find": "wristband",
+   "lines": [
+    "어흥! 나 한경이야. 얼굴이 은행잎 모양인 흰 호랑이지.",
+    "나는 호기심 많은 스무 살 대학생이라 행사마다 얼굴을 내밀어.",
+    "백호대동제 때 花:ONE 팔찌 찬 사람만 행운의 다트를 던졌거든. 그 팔찌 하나가 이 근처에 떨어졌어!"
+   ],
+   "en": {
+    "n": "Hangyeong mascot",
+    "role": "Hangyeong, the school character, announcing events outside the Student Center",
+    "lines": [
+     "Rawr! I'm Hangyeong. A white tiger with a ginkgo leaf face.",
+     "I'm a curious twenty-year-old student, so I show up at every event.",
+     "At Baekho Daedongje only people wearing the 花:ONE wristband could throw the lucky darts. One of those fell around here!"
+    ]
+   }
+  },
+  {
+   "id": "tulipsenior",
+   "icon": "🌷",
+   "n": "본관 앞 튤립 선배",
+   "role": "봄마다 본관 앞 튤립 색을 세는 4학년",
+   "at": {
+    "near": "^본관$"
+   },
+   "trail": "tulip",
+   "find": "tulipbloom",
+   "lines": [
+    "우리 학교 꽃이 튤립이야. 300가지 넘는 색이 같이 어울린다는 뜻이래.",
+    "2023년에 한국복지대학교랑 합쳐서 한경국립대학교가 됐잖아. 그래서 더 잘 어울리는 꽃 같아.",
+    "교명 공모 1등 이름은 다른 대학이랑 헷갈려서 못 썼대. 이름 짓기가 시험보다 어렵다니까.",
+    "튤립 한 송이 떨어졌던데, 무슨 색인지는 줍는 사람 마음이야."
+   ],
+   "en": {
+    "n": "Tulip senior",
+    "role": "A senior who counts the tulip colors outside the Main Building each spring",
+    "lines": [
+     "Our school flower is the tulip. It stands for more than 300 colors getting along.",
+     "In 2023 we merged with Korea National University of Welfare and became Hankyong National University. Feels like the right flower.",
+     "The name that won the naming contest couldn't be used because it was too close to another school's. Naming is harder than exams.",
+     "A tulip fell around here. What color it is depends on who picks it up."
+    ]
+   }
+  },
+  {
+   "id": "farmboots",
+   "icon": "👢",
+   "n": "실습장 장화 학생",
+   "role": "수업 전에 장화부터 챙기는 농학 전공 학생",
+   "at": {
+    "spot": "farm"
+   },
+   "trail": "farm1939",
+   "find": "boots",
+   "lines": [
+    "1939년 3월에 기부금을 모아 농업학교를 세웠고, 4월 15일에 처음 문을 열었어요.",
+    "이름은 몇 번 바뀌었어도 개교기념일은 그날 그대로예요.",
+    "저는 강의실보다 여기서 더 많이 배우는 것 같아요. 손으로 기르면 안 잊어버리거든요.",
+    "장화 한 켤레 가지런히 놓여 있는 거 보이죠? 1939년부터 내려온 학교 신발이에요."
+   ],
+   "en": {
+    "n": "Farm field boots student",
+    "role": "An agriculture student who grabs boots before class",
+    "lines": [
+     "In March 1939 donations founded a farm school, and it first opened on April 15.",
+     "The name changed a few times, but founding day has stayed the same.",
+     "I think I learn more here than in the classroom. What you grow by hand, you don't forget.",
+     "See the boots lined up neatly? School footwear since 1939."
+    ]
+   }
+  },
+  {
+   "id": "brassspoon",
+   "icon": "🥄",
+   "n": "후생관 첫 학식 새내기",
+   "role": "안성 유기 이야기에 빠진 1학년",
+   "at": {
+    "near": "^후생관$"
+   },
+   "find": "brass",
+   "lines": [
+    "첫 학식은 후생관에서 먹었어요. 생각보다 든든했어요.",
+    "'안성맞춤'이라는 말이 안성 놋그릇 솜씨에서 나왔대요. 딱 맞는다는 뜻이요.",
+    "그 솜씨로 만든 숟가락이 하나 있다는데, 학식에도 딱 맞겠죠?"
+   ],
+   "en": {
+    "n": "First cafeteria meal freshman",
+    "role": "A freshman hooked on the story of Anseong brassware",
+    "lines": [
+     "My first cafeteria meal was at Husaeng Hall. More filling than I expected.",
+     "They say the Korean phrase for 'a perfect fit' comes from Anseong's brassware craft.",
+     "Supposedly there's a spoon made that way around here. It'd fit cafeteria lunch perfectly, right?"
+    ]
+   }
+  },
+  {
+   "id": "clubrecruiter",
+   "icon": "📚",
+   "n": "도서관 앞 동아리 홍보 선배",
+   "role": "은행나무 아래서 동아리 전단을 나눠 주는 3학년",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "trail": "baekho",
+   "find": "ginkgo",
+   "lines": [
+    "동아리가 30개가 넘어. 하나만 골라도 학기가 바빠질걸.",
+    "우리 학교 나무가 은행나무야. 1억 년을 버틴 살아 있는 화석이래.",
+    "옛날엔 서원이랑 학교에 즐겨 심었다니까 도서관 앞이 딱 제자리지.",
+    "노란 잎 하나 주워 봐. 한경이 얼굴이랑 똑같이 생겼어."
+   ],
+   "en": {
+    "n": "Club recruiter senior",
+    "role": "A junior handing out club flyers under the ginkgo trees",
+    "lines": [
+     "There are more than 30 clubs. Pick just one and your semester fills up.",
+     "Our school tree is the ginkgo, a living fossil that's lasted a hundred million years.",
+     "It used to be planted at seowon and schools, so in front of the library is right where it belongs.",
+     "Pick up a yellow leaf. It looks just like Hangyeong's face."
+    ]
+   }
+  }
  ]
 }
