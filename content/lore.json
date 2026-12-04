@@ -14,7 +14,11 @@
   {"t": "단과대학 없이 학부로 나뉘어요. 소개할 때 학부 이름만 말하면 돼요.", "en": "There are no colleges here, just schools. You introduce yourself by your school name."},
   {"t": "동아리가 30개가 넘어요. 하나만 골라도 학기가 바빠져요.", "en": "There are over 30 clubs. Pick just one and your semester fills up."},
   {"t": "시험 기간엔 중앙도서관 불빛이 늦게까지 안 꺼져요.", "en": "During exams the Central Library lights stay on late."},
-  {"t": "평택에도 캠퍼스가 있어요. 누구나 함께 배우는 캠퍼스를 내세운대요.", "en": "There's a Pyeongtaek campus too. It stands for learning together, with or without disability."}
+  {"t": "평택에도 캠퍼스가 있어요. 누구나 함께 배우는 캠퍼스를 내세운대요.", "en": "There's a Pyeongtaek campus too. It stands for learning together, with or without disability."},
+  {"t": "안성 유기 공방에 가면 놋그릇 두드리는 소리가 들려요. 생각보다 맑은 소리예요.", "en": "At an Anseong brassware workshop you hear bowls being hammered. Clearer than you'd expect."},
+  {"t": "봄엔 안성천 둑길 따라 자전거 타기 좋아요. 바람이 좀 세긴 해요.", "en": "In spring the Anseongcheon embankment is great for cycling. Bit windy, though."},
+  {"t": "평택캠퍼스 친구랑 같은 학교인데 만나려면 버스 타야 해요. 통합 학교의 즐거운 숙제예요.", "en": "My friend at the Pyeongtaek campus goes to the same school, but we need a bus to meet. A fun homework of being a merged university."},
+  {"t": "안성 포도는 여름 끝물에 제일 맛있어요. 동네 사람들이 다 아는 비밀이에요.", "en": "Anseong grapes are best at the tail end of summer. Every local knows it."}
  ],
  "near": [
   {"rx": "중앙도서관", "t": "중앙도서관은 2004년에 생겼대요. 시험 기간 제 두 번째 집이에요.", "en": "The Central Library opened in 2004. During exams it's my second home."},
@@ -22,7 +26,18 @@
   {"rx": "^본관$", "t": "본관이에요. 대학 본부가 여기 있어서 서류 일은 다 여기로 와요.", "en": "That's the Main Building. The university office is here, so all the paperwork ends up here."},
   {"rx": "학생회관", "t": "학생회관 앞은 동아리 홍보철에 테이블이 쭉 깔려요.", "en": "Club recruitment season lines the front of the Student Center with tables."},
   {"rx": "체육관", "t": "체육관에서 응원 소리 들리면 백호들이 경기하는 날이에요.", "en": "If you hear cheering from the gym, the white tigers have a game."},
-  {"rx": "공동실험실습관|자연과학관", "t": "실험 있는 날은 하얀 가운 입은 사람들이 바쁘게 오가요.", "en": "On lab days, people in white coats hurry back and forth."}
+  {"rx": "공동실험실습관|자연과학관", "t": "실험 있는 날은 하얀 가운 입은 사람들이 바쁘게 오가요.", "en": "On lab days, people in white coats hurry back and forth."},
+  {"rx": "^인문사회관$", "t": "인문사회관 복도엔 토론 수업 끝나고도 계속 싸우는 사람들이 있어요. 물론 말로만요.", "en": "In the Humanities and Social Sciences hall, people keep debating after class ends. With words only, of course."},
+  {"rx": "3공학관|기계공학관", "t": "공학관 실습실은 기말 프로젝트 철이면 밤에도 불이 꺼지지 않아요.", "en": "The engineering labs stay lit all night when final projects are due."},
+  {"rx": "^후생관$", "t": "후생관 점심은 줄이 길어도 금방 빠져요. 배식하시는 손이 정말 빨라요.", "en": "The lunch line at Husaeng Hall is long but moves fast. The serving crew is quick."},
+  {"rx": "지역복합문화관", "t": "지역복합문화관엔 학생 말고 동네 분들도 많이 와요. 학교가 시내 한가운데라 그래요.", "en": "Plenty of locals come to the community culture center, not just students. The campus sits right in town."},
+  {"rx": "산학협력관", "t": "산학협력관에선 회사 이름 적힌 명찰 단 사람들이 자주 보여요.", "en": "You often see people with company name tags at the Industry Cooperation Hall."},
+  {"rx": "창조관", "t": "창조관이라니, 들어가기만 해도 아이디어가 나올 것 같은 이름이에요. 아직은 안 나왔어요.", "en": "Changjo Hall, the creation hall. Sounds like ideas should come just by walking in. Still waiting."},
+  {"rx": "제1농학관|제2농학관", "t": "농학관 실습 다녀오면 신발에 흙이 묻어 있어요. 이 학교가 농업학교에서 시작했다는 걸 신발이 기억해요.", "en": "After an agriculture lab my shoes come back muddy. They remember this school began as a farm school."},
+  {"rx": "축산기술지원센터", "t": "축산 쪽 실습 있는 날은 새벽부터 움직여요. 동물들은 늦잠을 안 자거든요.", "en": "Livestock lab days start at dawn. The animals never sleep in."},
+  {"rx": "미래융합기술대학원", "t": "저녁이면 퇴근하고 대학원 수업 들으러 오는 분들이 많아요. 다들 대단해요.", "en": "In the evening, lots of people come to graduate classes straight from work. Impressive, all of them."},
+  {"rx": "^안성시장$", "t": "안성시장 가면 국밥 한 그릇에 반찬이 푸짐해요. 수업 끝나고 자주 가요.", "en": "At Anseong Market a bowl of gukbap comes with plenty of side dishes. I go after class a lot."},
+  {"rx": "내혜홀광장", "t": "내혜홀광장은 저녁에 산책하는 사람이 많아요. 시험 끝난 날 여기서 바람 쐬요.", "en": "Naehyehol Square fills with evening walkers. I come here for air when exams are over."}
  ],
  "seasons": [
   {"id": "start", "months": [3, 9], "icon": "🌱", "t": "개강 주간", "en": "First week of classes", "hint": "학생회관에서 동아리 모집 구경하기", "hintEn": "Browse the club recruiting at the Student Union", "rx": "학생회관", "xp": 50, "say": "동아리가 30개 넘는다는데 개강 주간엔 다 같은 날 모집해요. 고르기 어려워요.", "sayEn": "There are over thirty clubs, and they all recruit the same week. Hard to choose."},
