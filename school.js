@@ -209,3 +209,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["안성 장터국밥", "Anseong market rice soup", "🍲", 1.13, 190], ["안성맞춤 한우 덮밥", "Hanwoo beef rice bowl", "🍖", 1.15, 150]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키미디어 공용 한경대학교 분류 사진(인문사회관, 제1공학관, 제2공학관, 정문) 설명에는 외벽 재료가 적혀 있지 않아 근거가 약함. 지방 국립대 일반형으로 벽돌과 콘크리트를 섞고 본관, 도서관, 새 연구동만 이름으로 정함
+window.SCHOOL.facades = { mix: { brick: .45, ribbon: .4, glass: .1, stone: .05 }, names: [["^본관$","stone"], ["중앙도서관","stone"], ["미래융합기술|산학협력관|3공학관","glass"], ["학생회관|후생관","ribbon"], ["체육관|변전실","ribbon"], ["농학관|축산기술|낙농기술|농업과학교육원","brick"]] };
