@@ -9,37 +9,71 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"near": "^중앙도서관$"},
+     "at": {
+      "near": "^중앙도서관$"
+     },
      "n": "중앙도서관",
      "t": "학교 나무 은행나무는 1억 년을 버틴 살아 있는 화석이다. 옛날엔 서원과 학교에 즐겨 심었다. 그러니 도서관 앞이 제자리다.",
-     "en": {"n": "Central Library", "t": "The school tree, the ginkgo, is a living fossil that has hung on for about 100 million years. People used to plant it at old academies and schools, so the library is right where it belongs."}
+     "en": {
+      "n": "Central Library",
+      "t": "The school tree, the ginkgo, is a living fossil that has hung on for about 100 million years. People used to plant it at old academies and schools, so the library is right where it belongs."
+     }
     },
     {
-     "at": {"near": "^학생회관$"},
+     "at": {
+      "near": "^학생회관$"
+     },
      "n": "학생회관",
      "t": "한경이는 호기심 많은 스무 살 대학생이라 행사마다 얼굴을 내민다는 설정이다. 총학생회실도 이 건물에 있으니, 행사 소식이 제일 먼저 도는 곳이다.",
-     "en": {"n": "Student Center", "t": "Hankyongyi is meant to be a curious 20-year-old student who turns up at every event. The student council office is in this building too, so event news starts here."}
+     "en": {
+      "n": "Student Center",
+      "t": "Hankyongyi is meant to be a curious 20-year-old student who turns up at every event. The student council office is in this building too, so event news starts here."
+     }
     },
     {
-     "at": {"near": "^본관$"},
+     "at": {
+      "near": "^본관$"
+     },
      "n": "본관",
      "t": "백호는 백두산부터 시베리아까지 사는 동물로, 학교는 여기에 자유와 용기, 끈기와 개척 정신을 담았다고 소개한다. 서류 마감 앞에서는 끈기가 제일 필요하다.",
-     "en": {"n": "Main Building", "t": "The white tiger roams from Baekdu Mountain to Siberia, and the school says it stands for freedom, courage, perseverance and a pioneering spirit. Facing a paperwork deadline, perseverance matters most."}
+     "en": {
+      "n": "Main Building",
+      "t": "The white tiger roams from Baekdu Mountain to Siberia, and the school says it stands for freedom, courage, perseverance and a pioneering spirit. Facing a paperwork deadline, perseverance matters most."
+     }
     },
     {
-     "at": {"spot": "field"},
+     "at": {
+      "spot": "field"
+     },
      "n": "대운동장",
      "t": "가을이면 백호대동제 무대가 선다. 2026년 주제는 '화원(花:ONE)'이었고, 입장 팔찌를 찬 사람만 행운의 다트를 던질 수 있었다.",
-     "en": {"n": "Main Field", "t": "Every autumn the Baekho Daedongje stage goes up here. The 2026 theme was Hwawon, Flower One, and only those wearing the festival wristband got to throw the lucky dart."}
+     "en": {
+      "n": "Main Field",
+      "t": "Every autumn the Baekho Daedongje stage goes up here. The 2026 theme was Hwawon, Flower One, and only those wearing the festival wristband got to throw the lucky dart."
+     }
     }
    ],
    "quiz": {
     "q": "학교 캐릭터 한경이의 얼굴은 무엇을 닮았을까요?",
-    "o": ["은행잎", "튤립 꽃잎", "단풍잎"],
+    "o": [
+     "은행잎",
+     "튤립 꽃잎",
+     "단풍잎"
+    ],
     "a": 0,
-    "en": {"q": "What is the face of the school character Hankyongyi shaped like?", "o": ["A ginkgo leaf", "A tulip petal", "A maple leaf"]}
+    "en": {
+     "q": "What is the face of the school character Hankyongyi shaped like?",
+     "o": [
+      "A ginkgo leaf",
+      "A tulip petal",
+      "A maple leaf"
+     ]
+    }
    },
-   "en": {"n": "The Ginkgo-Faced White Tiger", "intro": "The school character Hankyongyi is a white tiger with a ginkgo leaf face, the school tree and mascot animal in one. Follow the places Hankyongyi would love."}
+   "en": {
+    "n": "The Ginkgo-Faced White Tiger",
+    "intro": "The school character Hankyongyi is a white tiger with a ginkgo leaf face, the school tree and mascot animal in one. Follow the places Hankyongyi would love."
+   }
   },
   {
    "id": "farm1939",
@@ -49,43 +83,82 @@
    "xp": 80,
    "steps": [
     {
-     "at": {"spot": "gate"},
+     "at": {
+      "spot": "gate"
+     },
      "n": "정문",
      "t": "안성공립농업학교에서 시작해 농업고등학교, 농업전문대학, 산업대학교를 거쳐 1999년 한경대학교가 됐다. 이름은 몇 번 바뀌어도 개교기념일은 4월 15일 그대로다.",
-     "en": {"n": "Main Gate", "t": "From agricultural school to agricultural high school, junior college and industrial university, it became Hankyong National University in 1999. The name changed several times, but founding day stayed April 15."}
+     "en": {
+      "n": "Main Gate",
+      "t": "From agricultural school to agricultural high school, junior college and industrial university, it became Hankyong National University in 1999. The name changed several times, but founding day stayed April 15."
+     }
     },
     {
-     "at": {"near": "^제1농학관$"},
+     "at": {
+      "near": "^제1농학관$"
+     },
      "n": "제1농학관",
      "t": "농학관이 1, 2로 나뉠 만큼 농업은 이 학교의 큰 줄기다. 이 앞을 지나면 흙 냄새가 난다는 학생도 있다.",
-     "en": {"n": "First Agriculture Hall", "t": "Agriculture is big enough here to need two halls. Some students swear you can smell soil walking past."}
+     "en": {
+      "n": "First Agriculture Hall",
+      "t": "Agriculture is big enough here to need two halls. Some students swear you can smell soil walking past."
+     }
     },
     {
-     "at": {"near": "^그린낙농기술지원센터$"},
+     "at": {
+      "near": "^그린낙농기술지원센터$"
+     },
      "n": "그린낙농기술지원센터",
      "t": "낙농을 연구하는 센터. 학교는 일본 홋카이도의 낙농 대학과도 자매결연을 맺었다. 소 이야기로 바다를 건넌 셈이다.",
-     "en": {"n": "Green Dairy Technology Support Center", "t": "A center for dairy research. The school also has a sister tie with a dairy college in Hokkaido, Japan. Cows got this school across the sea."}
+     "en": {
+      "n": "Green Dairy Technology Support Center",
+      "t": "A center for dairy research. The school also has a sister tie with a dairy college in Hokkaido, Japan. Cows got this school across the sea."
+     }
     },
     {
-     "at": {"near": "^제2농학관, 축산기술지원센터$"},
+     "at": {
+      "near": "^제2농학관, 축산기술지원센터$"
+     },
      "n": "축산기술지원센터",
      "t": "2024년 몽골의 한 생명과학 대학에 같은 이름의 축산기술지원센터가 문을 열었다. 이 학교가 쌓은 축산 연구 경험을 건네준 자리다.",
-     "en": {"n": "Livestock Technology Support Center", "t": "In 2024 a Livestock Technology Support Center with the same name opened at a life sciences university in Mongolia, built on the livestock know-how this school shared."}
+     "en": {
+      "n": "Livestock Technology Support Center",
+      "t": "In 2024 a Livestock Technology Support Center with the same name opened at a life sciences university in Mongolia, built on the livestock know-how this school shared."
+     }
     },
     {
-     "at": {"spot": "farm"},
+     "at": {
+      "spot": "farm"
+     },
      "n": "농업 실습장",
      "t": "강의실에서 배운 걸 손으로 기르는 곳. 1939년 농업학교 학생들도 아마 이렇게 장화부터 챙겼을 것이다.",
-     "en": {"n": "Farm Practice Grounds", "t": "Where classroom lessons get grown by hand. The 1939 farm school students probably grabbed their boots first too."}
+     "en": {
+      "n": "Farm Practice Grounds",
+      "t": "Where classroom lessons get grown by hand. The 1939 farm school students probably grabbed their boots first too."
+     }
     }
    ],
    "quiz": {
     "q": "한경국립대 개교기념일은 언제일까요?",
-    "o": ["4월 15일", "9월 30일", "3월 1일"],
+    "o": [
+     "4월 15일",
+     "9월 30일",
+     "3월 1일"
+    ],
     "a": 0,
-    "en": {"q": "When is HKNU's Founding Day?", "o": ["April 15", "September 30", "March 1"]}
+    "en": {
+     "q": "When is HKNU's Founding Day?",
+     "o": [
+      "April 15",
+      "September 30",
+      "March 1"
+     ]
+    }
    },
-   "en": {"n": "The Soil of the 1939 Farm School", "intro": "In March 1939, donations were pooled to found an agricultural school, which opened on April 15. Walk the places that still smell of that soil."}
+   "en": {
+    "n": "The Soil of the 1939 Farm School",
+    "intro": "In March 1939, donations were pooled to found an agricultural school, which opened on April 15. Walk the places that still smell of that soil."
+   }
   },
   {
    "id": "tulip",
@@ -95,50 +168,343 @@
    "xp": 60,
    "steps": [
     {
-     "at": {"near": "^본관$"},
+     "at": {
+      "near": "^본관$"
+     },
      "n": "본관",
      "t": "2023년 한국복지대학교와 합쳐 한경국립대학교가 됐다. 교명 공모에서 1등 한 이름은 다른 대학과 헷갈릴 수 있어 못 썼다. 이름 짓기가 시험보다 어렵다.",
-     "en": {"n": "Main Building", "t": "In 2023 it merged with Korea National University of Welfare to become HKNU. The top pick in the naming poll couldn't be used because it was too close to another university's name. Naming is harder than any exam."}
+     "en": {
+      "n": "Main Building",
+      "t": "In 2023 it merged with Korea National University of Welfare to become HKNU. The top pick in the naming poll couldn't be used because it was too close to another university's name. Naming is harder than any exam."
+     }
     },
     {
-     "at": {"spot": "plaza"},
+     "at": {
+      "spot": "plaza"
+     },
      "n": "도서관 앞 쉼터",
      "t": "시험 기간엔 커피 들고 나온 사람들이 여기서 숨을 고른다. 평택캠퍼스는 장애가 있든 없든 함께 배우는 캠퍼스를 내세운다. 쉼터 벤치도 누구에게나 열려 있다.",
-     "en": {"n": "Library Square", "t": "In exam season, people step out here with coffee to catch their breath. The Pyeongtaek campus stands for learning together, with or without disability, and these benches are open to everyone too."}
+     "en": {
+      "n": "Library Square",
+      "t": "In exam season, people step out here with coffee to catch their breath. The Pyeongtaek campus stands for learning together, with or without disability, and these benches are open to everyone too."
+     }
     },
     {
-     "at": {"near": "^지역복합문화관$"},
+     "at": {
+      "near": "^지역복합문화관$"
+     },
      "n": "지역복합문화관",
      "t": "학교가 동네와 함께 쓰는 문화 공간. 담장 너머가 바로 안성 시내라, 학교와 도시의 경계가 유난히 얇다.",
-     "en": {"n": "Community Culture Complex", "t": "A culture space the school shares with the neighborhood. Downtown Anseong starts right past the wall, so the line between school and town is unusually thin."}
+     "en": {
+      "n": "Community Culture Complex",
+      "t": "A culture space the school shares with the neighborhood. Downtown Anseong starts right past the wall, so the line between school and town is unusually thin."
+     }
     },
     {
-     "at": {"spot": "eastgate"},
+     "at": {
+      "spot": "eastgate"
+     },
      "n": "동문",
      "t": "대학로 쪽으로 난 문. 수업 끝나고 이 문을 나서면 몇 걸음 만에 시내 구경이 시작된다.",
-     "en": {"n": "East Gate", "t": "The gate onto Daehak-ro. Step out after class and a few paces later you're exploring downtown."}
+     "en": {
+      "n": "East Gate",
+      "t": "The gate onto Daehak-ro. Step out after class and a few paces later you're exploring downtown."
+     }
     }
    ],
    "quiz": {
     "q": "지금 한경국립대의 학교 꽃 튤립에는 어떤 뜻이 담겼을까요?",
-    "o": ["여러 색이 한데 어울림", "빠른 봄소식", "변하지 않는 우정"],
+    "o": [
+     "여러 색이 한데 어울림",
+     "빠른 봄소식",
+     "변하지 않는 우정"
+    ],
     "a": 0,
-    "en": {"q": "What does HKNU's school flower, the tulip, stand for?", "o": ["Many colors coming together", "Early news of spring", "Unchanging friendship"]}
+    "en": {
+     "q": "What does HKNU's school flower, the tulip, stand for?",
+     "o": [
+      "Many colors coming together",
+      "Early news of spring",
+      "Unchanging friendship"
+     ]
+    }
    },
-   "en": {"n": "Many Colors Like a Tulip", "intro": "The school flower is now the tulip, chosen for its 300-plus colors coming together, fitting for a school that became one out of two in 2023. Walk the downtown campus in many colors."}
+   "en": {
+    "n": "Many Colors Like a Tulip",
+    "intro": "The school flower is now the tulip, chosen for its 300-plus colors coming together, fitting for a school that became one out of two in 2023. Walk the downtown campus in many colors."
+   }
+  },
+  {
+   "id": "names",
+   "icon": "🪪",
+   "n": "이름표를 여섯 번 바꾼 학교",
+   "intro": "1939년 안성공립농업학교로 시작해 2023년 한경국립대학교가 되기까지, 이 학교는 이름표를 여러 번 갈아 달았다. 이름이 바뀐 해를 따라 캠퍼스를 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^농업과학교육원$"
+     },
+     "n": "농업과학교육원",
+     "t": "1950년 5월 안성농업고등학교, 1965년 안성농업고등전문학교. 이름에 '농업'이 빠진 적이 한동안 없었다. 지금도 농업 교육은 이 학교의 굵은 뿌리다.",
+     "en": {
+      "n": "Agricultural Science Education Center",
+      "t": "Anseong Agricultural High School in May 1950, then a higher agricultural technical school in 1965. For a long time the word 'agriculture' never left the name, and farm education is still a deep root here."
+     }
+    },
+    {
+     "at": {
+      "near": "^공동실험실습관$"
+     },
+     "n": "공동실험실습관",
+     "t": "1979년 안성농업전문대학, 1993년 안성산업대학교. 그 사이 유전공학, 식품생물산업 같은 연구소가 생겼다. 흙에서 시작한 공부가 실험실까지 들어온 셈이다.",
+     "en": {
+      "n": "Joint Laboratory Center",
+      "t": "Anseong Agricultural Junior College in 1979, Anseong Industrial University in 1993. Along the way came institutes for genetic engineering and food bio-industry. Study that started in the soil moved into the lab."
+     }
+    },
+    {
+     "at": {
+      "near": "^미래융합기술대학원$"
+     },
+     "n": "미래융합기술대학원",
+     "t": "1996년 산업대학원 석사과정이 생겼고, 1999년 국립 한경대학교가 됐다. 산업대학교에서 일반대학교로 바뀐 것은 2012년 3월이다.",
+     "en": {
+      "n": "Graduate School of Future Convergence Technology",
+      "t": "A master's program opened in 1996, and in 1999 the school became Hankyong National University. It switched from an industrial university to a regular university in March 2012."
+     }
+    },
+    {
+     "at": {
+      "near": "^본관$"
+     },
+     "n": "본관",
+     "t": "2020년 6월 한국복지대학교와 합치기로 약속했고, 2023년 한경국립대학교로 다시 출발했다. 일곱 번째 이름표다. 다음 이름표는 아직 아무도 모른다.",
+     "en": {
+      "n": "Main Building",
+      "t": "In June 2020 it agreed to merge with Korea National University of Welfare, and in 2023 it relaunched as Hankyong National University under a new Korean name. Name tag number seven. Nobody knows the next one yet."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "1939년 이 학교가 처음 문을 열 때 이름은?",
+    "o": [
+     "안성공립농업학교",
+     "안성산업대학교",
+     "한경대학교"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was the school called when it first opened in 1939?",
+     "o": [
+      "Anseong Public Agricultural School",
+      "Anseong Industrial University",
+      "Hankyong University"
+     ]
+    }
+   },
+   "en": {
+    "n": "The School That Changed Name Tags Six Times",
+    "intro": "From Anseong Public Agricultural School in 1939 to Hankyong National University in 2023, this school has swapped its name tag many times. Follow the years the name changed across campus."
+   }
   }
  ],
  "finds": [
-  {"id": "ginkgo", "icon": "🍂", "n": "노란 은행잎", "d": "한경이 얼굴을 꼭 닮은 은행잎. 1억 년 버틴 나무의 잎이다.", "h": "시험 기간 두 번째 집이 되는 책의 건물", "at": {"near": "^중앙도서관$"}, "en": {"n": "Yellow ginkgo leaf", "d": "A leaf shaped just like Hankyongyi's face, from a tree species 100 million years old.", "h": "The book building that becomes a second home at exam time"}},
-  {"id": "tulipbloom", "icon": "🌷", "n": "튤립 한 송이", "d": "300가지 넘는 색 가운데 하나. 무슨 색을 주웠는지는 주운 사람 마음이다.", "h": "대학 본부가 들어 있는 건물 앞", "at": {"near": "^본관$"}, "en": {"n": "A single tulip", "d": "One of over 300 colors. Which color you picked up is up to you.", "h": "Outside the building that houses the administration"}},
-  {"id": "paw", "icon": "🐾", "n": "백호 발자국", "d": "축제가 끝난 운동장에 찍힌 커다란 하얀 발자국.", "h": "축제가 끝난 넓은 운동장", "at": {"spot": "field"}, "en": {"n": "White tiger pawprint", "d": "A big white pawprint left on the field after the festival.", "h": "On the wide field after the festival"}},
-  {"id": "wristband", "icon": "🎀", "n": "花:ONE 입장 팔찌", "d": "2026 백호대동제 입장 팔찌. 이게 있어야 행운의 다트를 던졌다.", "h": "총학생회실이 있는 건물 근처", "at": {"near": "^학생회관$"}, "en": {"n": "Flower One wristband", "d": "The 2026 Baekho festival wristband. You needed it to throw the lucky dart.", "h": "Near the building with the student council office"}},
-  {"id": "postcard1939", "icon": "📮", "n": "4월 15일 개교 엽서", "d": "1939년 기부금으로 세운 농업학교가 문을 연 날을 기념한 엽서.", "h": "학교로 들어서는 첫 문 근처", "at": {"spot": "gate"}, "en": {"n": "April 15 founding postcard", "d": "A postcard marking the day the donation-built farm school opened in 1939.", "h": "Near the first gate into campus"}},
-  {"id": "milk", "icon": "🥛", "n": "낙농센터 우유병", "d": "그린낙농기술지원센터 이름이 찍힌 작은 유리병.", "h": "젖소 연구를 돕는 센터 앞", "at": {"near": "^그린낙농기술지원센터$"}, "en": {"n": "Dairy center milk bottle", "d": "A little glass bottle stamped with the Green Dairy Center's name.", "h": "Outside the center that supports dairy research"}},
-  {"id": "mongolia", "icon": "✉️", "n": "몽골에서 온 감사 편지", "d": "같은 이름의 축산기술지원센터가 생긴 몽골에서 날아온 편지.", "h": "먼 초원 나라와 이어진 축산 건물", "at": {"near": "^제2농학관, 축산기술지원센터$"}, "en": {"n": "Thank-you letter from Mongolia", "d": "A letter from Mongolia, where a center with the same name opened.", "h": "The livestock building linked to a faraway grassland"}},
-  {"id": "boots", "icon": "🥾", "n": "흙 묻은 장화", "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.", "h": "장화 자국이 남은 흙냄새 나는 실습 밭", "at": {"spot": "farm"}, "en": {"n": "Muddy boots", "d": "Boots lined up by the practice field. School footwear since 1939.", "h": "The practice field that smells of soil"}},
-  {"id": "brass", "icon": "🥄", "n": "안성맞춤 유기 숟가락", "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.", "h": "새내기가 첫 학식을 먹는 건물", "at": {"near": "^후생관$"}, "en": {"n": "Anseong brass spoon", "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly.", "h": "Where freshmen eat their first cafeteria meal"}},
-  {"id": "fan", "icon": "🪭", "n": "남사당 줄타기 부채", "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.", "h": "시내로 곧장 이어지는 동쪽 문", "at": {"spot": "eastgate"}, "en": {"n": "Namsadang tightrope fan", "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate.", "h": "The east gate that opens straight into town"}}
+  {
+   "id": "ginkgo",
+   "icon": "🍂",
+   "n": "노란 은행잎",
+   "d": "한경이 얼굴을 꼭 닮은 은행잎. 1억 년 버틴 나무의 잎이다.",
+   "h": "시험 기간 두 번째 집이 되는 책의 건물",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "en": {
+    "n": "Yellow ginkgo leaf",
+    "d": "A leaf shaped just like Hankyongyi's face, from a tree species 100 million years old.",
+    "h": "The book building that becomes a second home at exam time"
+   }
+  },
+  {
+   "id": "tulipbloom",
+   "icon": "🌷",
+   "n": "튤립 한 송이",
+   "d": "300가지 넘는 색 가운데 하나. 무슨 색을 주웠는지는 주운 사람 마음이다.",
+   "h": "대학 본부가 들어 있는 건물 앞",
+   "at": {
+    "near": "^본관$"
+   },
+   "en": {
+    "n": "A single tulip",
+    "d": "One of over 300 colors. Which color you picked up is up to you.",
+    "h": "Outside the building that houses the administration"
+   }
+  },
+  {
+   "id": "paw",
+   "icon": "🐾",
+   "n": "백호 발자국",
+   "d": "축제가 끝난 운동장에 찍힌 커다란 하얀 발자국.",
+   "h": "축제가 끝난 넓은 운동장",
+   "at": {
+    "spot": "field"
+   },
+   "en": {
+    "n": "White tiger pawprint",
+    "d": "A big white pawprint left on the field after the festival.",
+    "h": "On the wide field after the festival"
+   }
+  },
+  {
+   "id": "wristband",
+   "icon": "🎀",
+   "n": "花:ONE 입장 팔찌",
+   "d": "2026 백호대동제 입장 팔찌. 이게 있어야 행운의 다트를 던졌다.",
+   "h": "총학생회실이 있는 건물 근처",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Flower One wristband",
+    "d": "The 2026 Baekho festival wristband. You needed it to throw the lucky dart.",
+    "h": "Near the building with the student council office"
+   }
+  },
+  {
+   "id": "postcard1939",
+   "icon": "📮",
+   "n": "4월 15일 개교 엽서",
+   "d": "1939년 기부금으로 세운 농업학교가 문을 연 날을 기념한 엽서.",
+   "h": "학교로 들어서는 첫 문 근처",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "April 15 founding postcard",
+    "d": "A postcard marking the day the donation-built farm school opened in 1939.",
+    "h": "Near the first gate into campus"
+   }
+  },
+  {
+   "id": "milk",
+   "icon": "🥛",
+   "n": "낙농센터 우유병",
+   "d": "그린낙농기술지원센터 이름이 찍힌 작은 유리병.",
+   "h": "젖소 연구를 돕는 센터 앞",
+   "at": {
+    "near": "^그린낙농기술지원센터$"
+   },
+   "en": {
+    "n": "Dairy center milk bottle",
+    "d": "A little glass bottle stamped with the Green Dairy Center's name.",
+    "h": "Outside the center that supports dairy research"
+   }
+  },
+  {
+   "id": "mongolia",
+   "icon": "✉️",
+   "n": "몽골에서 온 감사 편지",
+   "d": "같은 이름의 축산기술지원센터가 생긴 몽골에서 날아온 편지.",
+   "h": "먼 초원 나라와 이어진 축산 건물",
+   "at": {
+    "near": "^제2농학관, 축산기술지원센터$"
+   },
+   "en": {
+    "n": "Thank-you letter from Mongolia",
+    "d": "A letter from Mongolia, where a center with the same name opened.",
+    "h": "The livestock building linked to a faraway grassland"
+   }
+  },
+  {
+   "id": "boots",
+   "icon": "🥾",
+   "n": "흙 묻은 장화",
+   "d": "실습장 한쪽에 가지런히 놓인 장화. 1939년부터 내려온 학교 신발이다.",
+   "h": "장화 자국이 남은 흙냄새 나는 실습 밭",
+   "at": {
+    "spot": "farm"
+   },
+   "en": {
+    "n": "Muddy boots",
+    "d": "Boots lined up by the practice field. School footwear since 1939.",
+    "h": "The practice field that smells of soil"
+   }
+  },
+  {
+   "id": "brass",
+   "icon": "🥄",
+   "n": "안성맞춤 유기 숟가락",
+   "d": "'안성맞춤'이라는 말을 낳은 안성 놋그릇 솜씨로 만든 숟가락. 학식에 딱 맞는다.",
+   "h": "새내기가 첫 학식을 먹는 건물",
+   "at": {
+    "near": "^후생관$"
+   },
+   "en": {
+    "n": "Anseong brass spoon",
+    "d": "A spoon in the Anseong brassware tradition behind the Korean phrase for a perfect fit. Fits cafeteria lunch perfectly.",
+    "h": "Where freshmen eat their first cafeteria meal"
+   }
+  },
+  {
+   "id": "fan",
+   "icon": "🪭",
+   "n": "남사당 줄타기 부채",
+   "d": "가을 안성 남사당 공연에서 줄꾼이 쥐던 부채를 닮았다. 동문 밖이 바로 그 도시다.",
+   "h": "시내로 곧장 이어지는 동쪽 문",
+   "at": {
+    "spot": "eastgate"
+   },
+   "en": {
+    "n": "Namsadang tightrope fan",
+    "d": "Like the fan a tightrope walker holds at Anseong's autumn Namsadang shows. That town is right outside the East Gate.",
+    "h": "The east gate that opens straight into town"
+   }
+  },
+  {
+   "id": "magnolia",
+   "icon": "🤍",
+   "n": "백목련 꽃잎",
+   "d": "튤립 전에 학교 꽃이던 백목련의 하얀 꽃잎. 이름표처럼 꽃도 바뀌었다.",
+   "h": "사람과 사회를 공부하는 건물 앞",
+   "at": {
+    "near": "^인문사회관$"
+   },
+   "en": {
+    "n": "White magnolia petal",
+    "d": "A petal of the white magnolia, the school flower before the tulip. Like the name tag, the flower changed too.",
+    "h": "Outside the building for humanities and social sciences"
+   }
+  },
+  {
+   "id": "harum",
+   "icon": "🎪",
+   "n": "한아름제 옛 포스터",
+   "d": "가을마다 9월에 열던 축제 한아름제의 빛바랜 포스터.",
+   "h": "총학생회실이 있는 건물 게시판",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Old Hanareum Festival poster",
+    "d": "A faded poster from Hanareum, the festival once held every September.",
+    "h": "The notice board in the building with the student council office"
+   }
+  },
+  {
+   "id": "pingtung",
+   "icon": "🇹🇼",
+   "n": "핑퉁에서 온 엽서",
+   "d": "자매결연을 맺은 대만 핑퉁의 대학에서 보낸 엽서. 남쪽 나라 농장 사진이 찍혀 있다.",
+   "h": "학교 일을 꾸리는 본부 건물",
+   "at": {
+    "near": "^본관$"
+   },
+   "en": {
+    "n": "Postcard from Pingtung",
+    "d": "A postcard from the sister university in Pingtung, Taiwan, with a southern farm on the front.",
+    "h": "The headquarters building that runs the school"
+   }
+  }
  ],
  "folks": [
   {
@@ -300,35 +666,68 @@
      "Back from your lap? Now pick one club. Just one out of thirty-plus, how hard can it be?"
     ]
    }
+  },
+  {
+   "id": "nameclerk",
+   "icon": "🗂️",
+   "n": "인문사회관 기록 정리 조교",
+   "role": "학교 옛 이름이 적힌 상자를 정리하는 조교",
+   "at": {
+    "near": "^인문사회관$"
+   },
+   "trail": "names",
+   "find": "magnolia",
+   "lines": [
+    "상자마다 학교 이름이 달라요. 안성공립농업학교, 안성농업고등학교, 안성산업대학교, 한경대학교...",
+    "이름만 바뀐 게 아니에요. 예전엔 학교 꽃이 백목련이었대요. 지금은 튤립이고요.",
+    "어디선가 백목련 꽃잎 하나가 이 상자 사이로 떨어졌는데, 바람에 날아가 버렸네요."
+   ],
+   "after": [
+    "이름표 일곱 장을 다 모으셨네요. 저는 아직 다섯 번째 상자예요.",
+    "다음에 이름이 또 바뀌면 상자 하나 더 사야겠어요."
+   ],
+   "en": {
+    "n": "Records assistant in the Humanities Hall",
+    "role": "An assistant sorting boxes labeled with the school's old names",
+    "lines": [
+     "Every box has a different school name on it. Anseong Public Agricultural School, Anseong Agricultural High School, Anseong Industrial University, Hankyong University...",
+     "It wasn't only the name. The school flower used to be the white magnolia. Now it's the tulip.",
+     "A magnolia petal slipped out between these boxes somewhere, and the wind carried it off."
+    ],
+    "after": [
+     "You collected all seven name tags. I'm still on box five.",
+     "If the name changes again, I'll need one more box."
+    ]
+   }
   }
  ],
  "clubs": [
- null,
- {
-  "n": "농구 동아리 농동",
-  "d": "체육분과 중앙동아리. 해 질 녘 코트에서 3대3 한 판, 진 팀이 공을 줍는다.",
-  "en": {
-   "n": "Nongdong basketball club",
-   "d": "A central sports club. A 3-on-3 game on the court at dusk, and the losing team fetches the balls."
-  }
- },
- null,
- {
-  "n": "보드게임 동아리 다이서",
-  "d": "주사위 구르는 소리가 천막 밖까지 들린다. 처음 온 사람에게는 한 판 두면서 규칙을 알려 준다.",
-  "en": {
-   "n": "Dicer board game club",
-   "d": "You can hear dice rolling from outside the tent. Newcomers learn the rules by playing a round."
-  }
- },
- {
-  "n": "게임개발 동아리 파밍",
-  "d": "직접 만든 게임을 노트북에 띄워 두었다. 버그를 찾아 주면 고맙다며 받아 적는다.",
-  "en": {
-   "n": "FARMING-GAMES game dev club",
-   "d": "Their own games are running on a laptop. Find a bug and they thank you and write it down."
-  }
- },
- null
-]
+  null,
+  {
+   "n": "농구 동아리 농동",
+   "d": "체육분과 중앙동아리. 해 질 녘 코트에서 3대3 한 판, 진 팀이 공을 줍는다.",
+   "en": {
+    "n": "Nongdong basketball club",
+    "d": "A central sports club. A 3-on-3 game on the court at dusk, and the losing team fetches the balls."
+   }
+  },
+  null,
+  {
+   "n": "보드게임 동아리 다이서",
+   "d": "주사위 구르는 소리가 천막 밖까지 들린다. 처음 온 사람에게는 한 판 두면서 규칙을 알려 준다.",
+   "en": {
+    "n": "Dicer board game club",
+    "d": "You can hear dice rolling from outside the tent. Newcomers learn the rules by playing a round."
+   }
+  },
+  {
+   "n": "게임개발 동아리 파밍",
+   "d": "직접 만든 게임을 노트북에 띄워 두었다. 버그를 찾아 주면 고맙다며 받아 적는다.",
+   "en": {
+    "n": "FARMING-GAMES game dev club",
+    "d": "Their own games are running on a laptop. Find a bug and they thank you and write it down."
+   }
+  },
+  null
+ ]
 }
