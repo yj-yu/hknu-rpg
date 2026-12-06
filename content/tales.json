@@ -307,6 +307,69 @@
     "n": "The School That Changed Name Tags Six Times",
     "intro": "From Anseong Public Agricultural School in 1939 to Hankyong National University in 2023, this school has swapped its name tag many times. Follow the years the name changed across campus."
    }
+  },
+  {
+   "id": "naehyehol",
+   "icon": "🏯",
+   "n": "내혜홀에서 안성까지",
+   "intro": "학교 정문 앞 광장 이름이 왜 '내혜홀'일까. 이 고을이 1,300년 동안 쓴 이름들을 따라 시내 쪽으로 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^내혜홀광장$"
+     },
+     "n": "내혜홀광장",
+     "t": "내혜홀(奈兮忽)은 고구려가 이 고을을 부르던 이름이다. 백제 땅이 된 뒤에도 같은 이름을 썼다. 시민들이 저녁마다 걷는 광장이 가장 오래된 이름을 물려받았다.",
+     "en": {
+      "n": "Naehyehol Square",
+      "t": "Naehyehol was what Goguryeo called this town, and the name stayed even after it passed to Baekje. The square where people take their evening walks now carries the oldest name of all."
+     }
+    },
+    {
+     "at": {
+      "area": "^낙원역사공원$"
+     },
+     "n": "낙원역사공원",
+     "t": "757년 신라는 이 고을을 백성군으로 고쳤다. 깨끗하고 조용한 고을이라는 뜻이었다고 한다. 이 공원에는 고려 삼층석탑과 공덕비, 선정비 같은 비석 46기가 모여 있다. 흩어진 돌을 한데 모아 놓은 고을의 기억 창고다.",
+     "en": {
+      "n": "Nagwon History Park",
+      "t": "In 757 Silla renamed the town Baekseong, said to mean a clean, quiet place. The park gathers a Goryeo three-story stone pagoda and 46 old memorial steles. Stones once scattered around town now sit together like a memory shed."
+     }
+    },
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "고려 태조 때 이름이 안성이 되었고, 1362년 군으로 올라섰다. 바로 앞 해인 1361년 홍건적이 쳐들어왔을 때 안성 수령이 꾀를 내 적장을 베고 남쪽을 지켰다는 기록이 그 까닭으로 꼽힌다. 1939년 이 학교도 그 이름을 달고 문을 열었다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "Under Goryeo's founding king the town became Anseong, and in 1362 it was promoted to a county. The usual reason given: in 1361, when the Red Turban raiders came, the local magistrate tricked and killed their commander and shielded the south. In 1939 this school opened under the same name."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "고구려 때 안성을 부르던 이름은?",
+    "o": [
+     "내혜홀",
+     "백성군",
+     "한주"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What did Goguryeo call Anseong?",
+     "o": [
+      "Naehyehol",
+      "Baekseong",
+      "Hanju"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Naehyehol to Anseong",
+    "intro": "Why is the square by the main gate called Naehyehol? Walk toward town and follow the names this place has worn over 1,300 years."
+   }
   }
  ],
  "finds": [
